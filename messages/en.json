@@ -98,12 +98,7 @@
   "languagesStrip": {
     "heading": "Speak in your language. GetLekka understands.",
     "note": "More Indian languages coming later.",
-    "pills": [
-      "ಕನ್ನಡ",
-      "हिंदी",
-      "English",
-      "Mix"
-    ],
+    "pills": ["ಕನ್ನಡ", "हिंदी", "English", "Mix"],
     "sub": "You don't need to learn a new language to keep accounts. Speak the way you talk every day."
   },
   "trust": {
@@ -140,11 +135,7 @@
       "Polite payment reminders",
       "Day-end calculator & 9 PM summary"
     ],
-    "proFeatures": [
-      "Unlimited entries",
-      "Everything in Basic",
-      "Priority support"
-    ]
+    "proFeatures": ["Unlimited entries", "Everything in Basic", "Priority support"]
   },
   "faq": {
     "tag": "FREQUENTLY ASKED QUESTIONS",
@@ -195,11 +186,7 @@
     "proTitle": "Pro",
     "proPrice": "₹299",
     "proPeriod": "/month",
-    "proFeatures": [
-      "Unlimited entries",
-      "Everything in Basic",
-      "Priority support"
-    ],
+    "proFeatures": ["Unlimited entries", "Everything in Basic", "Priority support"],
     "cta": "Join the free pilot"
   },
   "aboutPage": {
@@ -324,9 +311,7 @@
         },
         {
           "h": "3. Why we collect it",
-          "p": [
-            "To run the service, to contact pilot shops, and to answer your messages."
-          ]
+          "p": ["To run the service, to contact pilot shops, and to answer your messages."]
         },
         {
           "h": "4. Where it is stored and for how long",
@@ -348,9 +333,7 @@
         },
         {
           "h": "7. Children",
-          "p": [
-            "GetLekka is not meant for people under 18."
-          ]
+          "p": ["GetLekka is not meant for people under 18."]
         },
         {
           "h": "8. Security",
@@ -360,15 +343,11 @@
         },
         {
           "h": "9. Changes to this policy",
-          "p": [
-            "If we change this policy we will update the date at the top of this page."
-          ]
+          "p": ["If we change this policy we will update the date at the top of this page."]
         },
         {
           "h": "10. Contact and grievances",
-          "p": [
-            "For questions, requests or complaints, write to getlekka.hello@gmail.com."
-          ]
+          "p": ["For questions, requests or complaints, write to getlekka.hello@gmail.com."]
         }
       ]
     },
@@ -395,9 +374,7 @@
         },
         {
           "h": "4. We keep records only",
-          "p": [
-            "GetLekka keeps records. It does not hold, move or collect money on your behalf."
-          ]
+          "p": ["GetLekka keeps records. It does not hold, move or collect money on your behalf."]
         },
         {
           "h": "5. Acceptable use",
@@ -407,9 +384,7 @@
         },
         {
           "h": "6. WhatsApp terms",
-          "p": [
-            "GetLekka works through WhatsApp, so WhatsApp's own terms and policies also apply to you."
-          ]
+          "p": ["GetLekka works through WhatsApp, so WhatsApp's own terms and policies also apply to you."]
         },
         {
           "h": "7. Limitation of liability",
@@ -431,9 +406,7 @@
         },
         {
           "h": "10. Contact",
-          "p": [
-            "Questions? Write to getlekka.hello@gmail.com."
-          ]
+          "p": ["Questions? Write to getlekka.hello@gmail.com."]
         }
       ]
     },

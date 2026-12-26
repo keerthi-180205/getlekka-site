@@ -17,7 +17,8 @@ export default function FeaturesSection() {
   const mock = useTranslations('hero.mockup');
   const pills = langs.raw('pills') as string[];
 
-  const card = 'group relative flex flex-col overflow-hidden rounded-3xl p-7 transition-all duration-300 hover:-translate-y-1.5';
+  const card =
+    'group relative flex flex-col overflow-hidden rounded-3xl p-7 transition-all duration-300 hover:-translate-y-1.5';
   const light = `${card} bg-white ring-1 ring-primary/10 shadow-resting hover:shadow-lift`;
   const tile = 'flex h-12 w-12 items-center justify-center rounded-2xl';
   const mini = 'mt-auto pt-6';
@@ -31,7 +32,10 @@ export default function FeaturesSection() {
           {/* f1 — Voice credit book (hero card) */}
           <article className={`${card} on-dark bg-primary text-white shadow-lift md:col-span-2`}>
             <div aria-hidden="true" className="ledger-grid-light absolute inset-0 opacity-70" />
-            <div aria-hidden="true" className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brand-green/40 blur-3xl" />
+            <div
+              aria-hidden="true"
+              className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brand-green/40 blur-3xl"
+            />
             <div className="relative grid gap-8 md:grid-cols-12 md:items-center">
               <div className="md:col-span-6">
                 <span className={`${tile} bg-brand-amber text-primary`}>
@@ -52,7 +56,10 @@ export default function FeaturesSection() {
                 </div>
                 <div className="mt-3 flex justify-center gap-2">
                   {pills.map((p) => (
-                    <span key={p} className="rounded-full bg-white/10 px-3 py-1 text-sm font-semibold ring-1 ring-white/15">
+                    <span
+                      key={p}
+                      className="rounded-full bg-white/10 px-3 py-1 text-sm font-semibold ring-1 ring-white/15"
+                    >
                       {p}
                     </span>
                   ))}
@@ -71,7 +78,9 @@ export default function FeaturesSection() {
             <div aria-hidden="true" className={mini}>
               <div className="flex items-center justify-between rounded-2xl bg-surface p-3 ring-1 ring-primary/10">
                 <span className="font-display font-extrabold text-primary">₹1,100</span>
-                <span className="rounded-full bg-brand-green px-3 py-1 text-xs font-bold text-white">UPI</span>
+                <span className="rounded-full bg-brand-green px-3 py-1 text-xs font-bold text-white">
+                  UPI
+                </span>
               </div>
             </div>
           </article>
@@ -85,10 +94,21 @@ export default function FeaturesSection() {
             <p className="mt-3 leading-relaxed text-on-surface-variant">{t('f3Desc')}</p>
             <div aria-hidden="true" className={mini}>
               <div className="paper rounded-2xl border border-line px-4 py-3 pl-12 font-display text-sm font-bold text-on-surface-variant">
-                <div className="flex justify-between"><span>500</span><span>+</span></div>
-                <div className="flex justify-between"><span>1,200</span><span>+</span></div>
-                <div className="flex justify-between"><span>350</span><span>=</span></div>
-                <div className="mt-1 border-t-2 border-primary/30 pt-1 text-right text-lg text-primary">₹2,050</div>
+                <div className="flex justify-between">
+                  <span>500</span>
+                  <span>+</span>
+                </div>
+                <div className="flex justify-between">
+                  <span>1,200</span>
+                  <span>+</span>
+                </div>
+                <div className="flex justify-between">
+                  <span>350</span>
+                  <span>=</span>
+                </div>
+                <div className="mt-1 border-t-2 border-primary/30 pt-1 text-right text-lg text-primary">
+                  ₹2,050
+                </div>
               </div>
             </div>
           </article>

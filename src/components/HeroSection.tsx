@@ -45,13 +45,19 @@ export default function HeroSection() {
               </ButtonLink>
               <ButtonLink href="#how" variant="secondary" size="lg">
                 {t('ctaSecondary')}
-                <ChevronDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
+                <ChevronDown
+                  className="h-4 w-4 transition-transform group-hover:translate-y-0.5"
+                  aria-hidden="true"
+                />
               </ButtonLink>
             </div>
 
             <ul className="mt-8 flex flex-col items-center gap-x-6 gap-y-3 sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start">
               {points.map((p) => (
-                <li key={p} className="flex items-start gap-2 text-left text-[0.95rem] font-semibold text-on-surface-variant">
+                <li
+                  key={p}
+                  className="flex items-start gap-2 text-left text-[0.95rem] font-semibold text-on-surface-variant"
+                >
                   <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand-green" aria-hidden="true" />
                   {p}
                 </li>

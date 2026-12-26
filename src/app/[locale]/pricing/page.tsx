@@ -56,10 +56,14 @@ export default async function PricingPage({ params }: Props) {
             />
           </div>
 
-          <p className="mx-auto mt-10 max-w-xl text-center text-lg font-semibold text-primary">{t('firstMonthFree')}</p>
+          <p className="mx-auto mt-10 max-w-xl text-center text-lg font-semibold text-primary">
+            {t('firstMonthFree')}
+          </p>
 
           <div className="mx-auto mt-16 max-w-2xl">
-            <h2 className="font-display text-2xl font-extrabold text-primary sm:text-3xl">{t('faqHeading')}</h2>
+            <h2 className="font-display text-2xl font-extrabold text-primary sm:text-3xl">
+              {t('faqHeading')}
+            </h2>
             <div className="mt-6 space-y-3">
               {faqs.map((f) => (
                 <details

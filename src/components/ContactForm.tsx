@@ -105,7 +105,13 @@ export default function ContactForm() {
         </label>
       </div>
 
-      <Field id="contact-name" label={t('nameLabel')} required requiredSr={f('requiredSr')} error={errors.name}>
+      <Field
+        id="contact-name"
+        label={t('nameLabel')}
+        required
+        requiredSr={f('requiredSr')}
+        error={errors.name}
+      >
         <input
           id="contact-name"
           type="text"
@@ -117,7 +123,13 @@ export default function ContactForm() {
         />
       </Field>
 
-      <Field id="contact-email" label={t('emailLabel')} required requiredSr={f('requiredSr')} error={errors.email}>
+      <Field
+        id="contact-email"
+        label={t('emailLabel')}
+        required
+        requiredSr={f('requiredSr')}
+        error={errors.email}
+      >
         <input
           id="contact-email"
           type="email"
@@ -140,7 +152,13 @@ export default function ContactForm() {
         />
       </Field>
 
-      <Field id="contact-message" label={t('messageLabel')} required requiredSr={f('requiredSr')} error={errors.message}>
+      <Field
+        id="contact-message"
+        label={t('messageLabel')}
+        required
+        requiredSr={f('requiredSr')}
+        error={errors.message}
+      >
         <textarea
           id="contact-message"
           rows={5}

@@ -40,9 +40,15 @@ export default function PlanCard({
         {tag}
       </span>
 
-      <h3 className={`font-display text-lg font-extrabold ${featured ? 'text-primary-fixed' : 'text-primary'}`}>{title}</h3>
+      <h3
+        className={`font-display text-lg font-extrabold ${featured ? 'text-primary-fixed' : 'text-primary'}`}
+      >
+        {title}
+      </h3>
       <p className="mt-3 flex items-baseline gap-1.5">
-        <span className={`font-display text-5xl font-extrabold tracking-tight ${featured ? 'text-white' : 'text-primary'}`}>
+        <span
+          className={`font-display text-5xl font-extrabold tracking-tight ${featured ? 'text-white' : 'text-primary'}`}
+        >
           {price}
         </span>
         <span className={featured ? 'text-primary-fixed/80' : 'text-on-surface-variant'}>{period}</span>

@@ -15,7 +15,10 @@ export default function TrustSection() {
   return (
     <section className="on-dark relative isolate overflow-hidden bg-primary section-y text-white">
       <div aria-hidden="true" className="ledger-grid-light absolute inset-0 -z-10" />
-      <div aria-hidden="true" className="absolute left-1/2 top-0 -z-10 h-72 w-[40rem] -translate-x-1/2 rounded-full bg-brand-green/40 blur-3xl" />
+      <div
+        aria-hidden="true"
+        className="absolute left-1/2 top-0 -z-10 h-72 w-[40rem] -translate-x-1/2 rounded-full bg-brand-green/40 blur-3xl"
+      />
 
       <div className="container-x">
         <div className="flex flex-col items-center text-center">
@@ -35,7 +38,9 @@ export default function TrustSection() {
                 <Icon className="h-6 w-6" aria-hidden="true" />
               </span>
               <div>
-                <h3 className="font-display text-lg font-extrabold leading-snug text-white">{t(`${key}Title`)}</h3>
+                <h3 className="font-display text-lg font-extrabold leading-snug text-white">
+                  {t(`${key}Title`)}
+                </h3>
                 <p className="mt-1.5 leading-relaxed text-primary-fixed/85">{t(key)}</p>
               </div>
             </li>

@@ -6,27 +6,41 @@
     "dev": "next dev",
     "build": "next build && node scripts/copy-en-to-root.mjs",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "format": "prettier --write \"**/*.{ts,tsx,md,json,css}\""
+    "format": "prettier --write \"**/*.{ts,tsx,mjs,md,json,css,yml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,mjs,md,json,css,yml}\"",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
   },
   "dependencies": {
     "lucide-react": "^0.469.0",
     "next": "^15.1.0",
-    "next-intl": "^3.26.1",
+    "next-intl": "^4.15.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@playwright/test": "^1.65.1",
     "@types/node": "^22.10.2",
     "@types/react": "^19.0.1",
     "@types/react-dom": "^19.0.1",
     "autoprefixer": "^10.4.20",
     "eslint": "^9.16.0",
     "eslint-config-next": "^15.1.0",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.33",
     "prettier": "^3.4.2",
+    "serve": "^14.2.8",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "8.5.33"
+    }
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

@@ -21,7 +21,9 @@ export default function PageHeader({ eyebrow, title, description, children }: Pa
           {title}
         </h1>
         {description && (
-          <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-on-surface-variant">{description}</p>
+          <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-on-surface-variant">
+            {description}
+          </p>
         )}
         {children}
       </div>

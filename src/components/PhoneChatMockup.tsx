@@ -46,7 +46,9 @@ export default function PhoneChatMockup() {
           <Calculator className="h-5 w-5" />
         </span>
         <span className="text-left leading-tight">
-          <span className="block text-[11px] font-semibold text-on-surface-variant">{features('f3Title')}</span>
+          <span className="block text-[11px] font-semibold text-on-surface-variant">
+            {features('f3Title')}
+          </span>
           <span className="block font-display text-base font-extrabold text-primary">₹2,050</span>
         </span>
       </div>
@@ -58,7 +60,9 @@ export default function PhoneChatMockup() {
           <Moon className="h-5 w-5" />
         </span>
         <span className="text-left leading-tight">
-          <span className="block text-[11px] font-semibold text-on-surface-variant">{features('f4Title')}</span>
+          <span className="block text-[11px] font-semibold text-on-surface-variant">
+            {features('f4Title')}
+          </span>
           <span className="block font-display text-base font-extrabold text-primary">9:00</span>
         </span>
       </div>
@@ -70,11 +74,17 @@ export default function PhoneChatMockup() {
         className="chat-anim relative rounded-[2.75rem] bg-[#0a1f17] p-[9px] shadow-phone ring-1 ring-black/10"
       >
         {/* Speaker notch */}
-        <div aria-hidden="true" className="absolute left-1/2 top-[14px] z-10 h-[18px] w-[78px] -translate-x-1/2 rounded-full bg-[#0a1f17]" />
+        <div
+          aria-hidden="true"
+          className="absolute left-1/2 top-[14px] z-10 h-[18px] w-[78px] -translate-x-1/2 rounded-full bg-[#0a1f17]"
+        />
 
         <div className="overflow-hidden rounded-[2.2rem] bg-wa-wall">
           {/* Status bar */}
-          <div aria-hidden="true" className="flex items-center justify-between bg-primary-container px-6 pb-1 pt-2.5 text-[11px] font-semibold text-white">
+          <div
+            aria-hidden="true"
+            className="flex items-center justify-between bg-primary-container px-6 pb-1 pt-2.5 text-[11px] font-semibold text-white"
+          >
             <span>9:14</span>
             <span className="flex items-center gap-1">
               <Signal className="h-3 w-3" />
@@ -84,7 +94,10 @@ export default function PhoneChatMockup() {
           </div>
 
           {/* Chat header */}
-          <div aria-hidden="true" className="flex items-center gap-2 bg-primary-container px-2 pb-2.5 pt-1.5 text-white">
+          <div
+            aria-hidden="true"
+            className="flex items-center gap-2 bg-primary-container px-2 pb-2.5 pt-1.5 text-white"
+          >
             <ChevronLeft className="h-5 w-5 shrink-0" />
             <span className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white">
               <LogoMark className="h-7 w-7" />
@@ -97,7 +110,10 @@ export default function PhoneChatMockup() {
           </div>
 
           {/* Messages */}
-          <div aria-hidden="true" className="chat-wallpaper flex min-h-[372px] flex-col justify-end gap-2.5 px-3 py-4">
+          <div
+            aria-hidden="true"
+            className="chat-wallpaper flex min-h-[372px] flex-col justify-end gap-2.5 px-3 py-4"
+          >
             {/* 1 — owner voice note (outgoing) */}
             <div className="flex justify-end">
               <div className="relative max-w-[88%] rounded-2xl rounded-tr-sm border border-wa-border bg-wa-bubble px-2.5 pb-1.5 pt-2.5 shadow-sm">
@@ -118,7 +134,9 @@ export default function PhoneChatMockup() {
                     <Mic className="h-3 w-3" />
                   </span>
                 </div>
-                <p className="mt-2 text-[12.5px] italic leading-snug text-on-surface">“{t('voiceNoteShopkeeper')}”</p>
+                <p className="mt-2 text-[12.5px] italic leading-snug text-on-surface">
+                  “{t('voiceNoteShopkeeper')}”
+                </p>
                 <div className="mt-1 flex items-center justify-between text-[10px] text-on-surface-variant">
                   <span>{t('voiceDuration')}</span>
                   <span className="flex items-center gap-1">
@@ -134,7 +152,9 @@ export default function PhoneChatMockup() {
               <div className="max-w-[90%] overflow-hidden rounded-2xl rounded-tl-sm bg-white shadow-sm">
                 <div className="px-3 pb-2 pt-2.5">
                   <p className="text-[13px] font-bold leading-snug text-primary">{t('botResponseTitle')}</p>
-                  <p className="mt-0.5 text-[12px] leading-snug text-on-surface-variant">{t('botResponseDue')}</p>
+                  <p className="mt-0.5 text-[12px] leading-snug text-on-surface-variant">
+                    {t('botResponseDue')}
+                  </p>
                   <p className="mt-1 text-right text-[10px] text-on-surface-variant">9:14</p>
                 </div>
                 <div className="flex items-center justify-center gap-1.5 border-t border-surface-container-high py-2 text-[12.5px] font-bold text-brand-green">

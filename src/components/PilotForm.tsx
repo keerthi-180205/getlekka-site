@@ -117,7 +117,8 @@ export default function PilotForm() {
   }
 
   const hasErrors = Object.values(errors).some(Boolean);
-  const control = (key: keyof Values, help?: string) => describedBy(FIELD_IDS[key] ?? '', { error: errors[key], help });
+  const control = (key: keyof Values, help?: string) =>
+    describedBy(FIELD_IDS[key] ?? '', { error: errors[key], help });
 
   return (
     <form
@@ -156,7 +157,13 @@ export default function PilotForm() {
         />
       </Field>
 
-      <Field id="pilot-shop" label={t('shopNameLabel')} required requiredSr={f('requiredSr')} error={errors.shopName}>
+      <Field
+        id="pilot-shop"
+        label={t('shopNameLabel')}
+        required
+        requiredSr={f('requiredSr')}
+        error={errors.shopName}
+      >
         <input
           id="pilot-shop"
           type="text"
@@ -169,7 +176,13 @@ export default function PilotForm() {
         />
       </Field>
 
-      <Field id="pilot-type" label={t('shopTypeLabel')} required requiredSr={f('requiredSr')} error={errors.shopType}>
+      <Field
+        id="pilot-type"
+        label={t('shopTypeLabel')}
+        required
+        requiredSr={f('requiredSr')}
+        error={errors.shopType}
+      >
         <select
           id="pilot-type"
           value={values.shopType}
@@ -304,7 +317,10 @@ export default function PilotForm() {
         ) : (
           <>
             <span>{t('submitBtn')}</span>
-            <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+            <ArrowRight
+              className="h-5 w-5 transition-transform group-hover:translate-x-0.5"
+              aria-hidden="true"
+            />
           </>
         )}
       </button>

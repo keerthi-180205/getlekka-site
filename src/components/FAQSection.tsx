@@ -22,7 +22,9 @@ export default function FAQSection() {
               </span>
               <span className="leading-tight">
                 <span className="block font-display font-extrabold text-primary">{t('moreTitle')}</span>
-                <span className="block text-brand-green underline-offset-4 group-hover:underline">{common('email')}</span>
+                <span className="block text-brand-green underline-offset-4 group-hover:underline">
+                  {common('email')}
+                </span>
               </span>
             </a>
           </div>

@@ -40,7 +40,11 @@ export default function Footer() {
       <div className="container-x pb-28 pt-14 md:pb-10 md:pt-20">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-6">
-            <Link href={pagePath(locale)} aria-label={common('brandName')} className="inline-block rounded-xl">
+            <Link
+              href={pagePath(locale)}
+              aria-label={common('brandName')}
+              className="inline-block rounded-xl"
+            >
               <Logo tone="light" />
             </Link>
             <p className="mt-6 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">

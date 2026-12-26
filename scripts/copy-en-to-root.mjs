@@ -8,4 +8,3 @@ if (fs.existsSync(enDir)) {
   fs.cpSync(enDir, outDir, { recursive: true });
   console.log('✓ Successfully copied out/en to root out/ (English default at /)');
 }
-

@@ -35,7 +35,10 @@ export default async function PilotPage({ params }: Props) {
           <div className="lg:col-span-5">
             <div className="on-dark relative isolate overflow-hidden rounded-[2rem] bg-primary p-7 text-white shadow-lift sm:p-10 lg:sticky lg:top-28">
               <div aria-hidden="true" className="ledger-grid-light absolute inset-0 -z-10" />
-              <div aria-hidden="true" className="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-brand-green/40 blur-3xl" />
+              <div
+                aria-hidden="true"
+                className="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-brand-green/40 blur-3xl"
+              />
 
               <div className="flex flex-wrap gap-2">
                 <span className="inline-flex items-center gap-2 rounded-full bg-brand-amber px-3.5 py-1.5 text-sm font-bold text-primary">

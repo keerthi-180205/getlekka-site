@@ -11,8 +11,14 @@ export default function FinalCTASection() {
     <section className="bg-surface px-4 pb-16 pt-6 sm:px-6 md:pb-24">
       <div className="on-dark relative isolate mx-auto max-w-content overflow-hidden rounded-[2rem] bg-primary px-6 py-14 text-center text-white shadow-phone sm:px-12 md:py-20">
         <div aria-hidden="true" className="ledger-grid-light absolute inset-0 -z-10" />
-        <div aria-hidden="true" className="absolute -left-20 -top-20 -z-10 h-72 w-72 rounded-full bg-brand-green/50 blur-3xl" />
-        <div aria-hidden="true" className="absolute -bottom-24 -right-16 -z-10 h-72 w-72 rounded-full bg-brand-amber/30 blur-3xl" />
+        <div
+          aria-hidden="true"
+          className="absolute -left-20 -top-20 -z-10 h-72 w-72 rounded-full bg-brand-green/50 blur-3xl"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute -bottom-24 -right-16 -z-10 h-72 w-72 rounded-full bg-brand-amber/30 blur-3xl"
+        />
         <span
           aria-hidden="true"
           className="absolute -right-4 -top-10 -z-10 select-none font-display text-[16rem] font-extrabold leading-none text-white/[0.04]"

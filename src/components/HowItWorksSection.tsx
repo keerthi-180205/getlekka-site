@@ -55,7 +55,9 @@ export default function HowItWorksSection() {
           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-amber/25 text-gold">
             <BellRing className="h-5 w-5" aria-hidden="true" />
           </span>
-          <p className="flex-1 text-[0.9rem] font-bold leading-snug text-primary">{mock('botResponseSummary')}</p>
+          <p className="flex-1 text-[0.9rem] font-bold leading-snug text-primary">
+            {mock('botResponseSummary')}
+          </p>
           <CheckCheck className="h-4 w-4 shrink-0 text-sky-500" aria-hidden="true" />
         </div>
       ),

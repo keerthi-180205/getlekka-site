@@ -45,7 +45,9 @@ export default function SectionHeading({
         {title}
       </Tag>
       {description && (
-        <p className={`text-lg leading-relaxed ${isLight ? 'text-primary-fixed/85' : 'text-on-surface-variant'}`}>
+        <p
+          className={`text-lg leading-relaxed ${isLight ? 'text-primary-fixed/85' : 'text-on-surface-variant'}`}
+        >
           {description}
         </p>
       )}

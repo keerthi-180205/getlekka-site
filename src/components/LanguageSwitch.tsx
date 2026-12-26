@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { useLocale } from 'next-intl';
 import { Languages } from 'lucide-react';
+import { ENABLED_LOCALES } from '@/lib/locales';
 import { localePrefix } from '@/lib/paths';
 
 /** Switches EN ⇄ ಕನ್ನಡ, keeping the user on the same page. Names are shown in their own script. */
@@ -14,6 +15,10 @@ export default function LanguageSwitch({ className = '' }: { className?: string 
   // Strip any locale prefix, then add the target one. Paths always end with a slash.
   const bare = pathname.replace(/^\/(en|kn)(?=\/|$)/, '') || '/';
   const withSlash = bare.endsWith('/') ? bare : `${bare}/`;
+  // Hidden until a second language is published (see src/lib/locales.ts). After the hooks above, as React requires.
+  if (ENABLED_LOCALES.length < 2) {
+    return null;
+  }
   const isKannada = locale === 'kn';
   const target = `${localePrefix(isKannada ? 'en' : 'kn')}${withSlash}`;
 

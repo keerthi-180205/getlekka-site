@@ -1,10 +1,22 @@
 import { test, expect, type Page } from '@playwright/test';
 
-const SLUGS = ['', 'pricing/', 'about/', 'pilot/', 'contact/', 'privacy/', 'terms/'];
-const LOCALES = [
-  { name: 'English', prefix: '/', lang: 'en-IN' },
-  { name: 'Kannada', prefix: '/kn/', lang: 'kn-IN' },
+const SLUGS = [
+  '',
+  'features/',
+  'how-it-works/',
+  'voice/',
+  'for-shops/',
+  'pricing/',
+  'download/',
+  'about/',
+  'pilot/',
+  'contact/',
+  'help/',
+  'privacy/',
+  'terms/',
 ];
+// Kannada is switched off for now (src/lib/locales.ts). Add it back here when it is published.
+const LOCALES = [{ name: 'English', prefix: '/', lang: 'en-IN' }];
 const ALL_PAGES = LOCALES.flatMap((l) => SLUGS.map((s) => ({ ...l, path: `${l.prefix}${s}` })));
 
 async function collectErrors(page: Page) {
@@ -14,7 +26,7 @@ async function collectErrors(page: Page) {
   return errors;
 }
 
-test.describe('every page, both languages', () => {
+test.describe('every page', () => {
   for (const p of ALL_PAGES) {
     test(`${p.path} loads and is well-formed`, async ({ page }) => {
       const errors = await collectErrors(page);
@@ -25,7 +37,7 @@ test.describe('every page, both languages', () => {
       await expect(page.locator('h1')).toHaveCount(1);
       expect((await page.title()).length).toBeGreaterThan(5);
       await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
-      await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(3);
+      await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(2);
 
       // no horizontal scrolling at any tested viewport (360px mobile project included)
       const overflow = await page.evaluate(
@@ -41,7 +53,7 @@ test.describe('every page, both languages', () => {
 });
 
 test.describe('site files', () => {
-  test('sitemap lists every page in both languages', async ({ request }) => {
+  test('sitemap lists every published page', async ({ request }) => {
     const res = await request.get('/sitemap.xml');
     expect(res.status()).toBe(200);
     const xml = await res.text();
@@ -61,18 +73,9 @@ test.describe('site files', () => {
 });
 
 test.describe('language switch', () => {
-  test('keeps you on the same page (English → Kannada → English)', async ({ page }) => {
-    await page.goto('/pricing/');
-    await page.getByRole('link', { name: /ಕನ್ನಡ/ }).first().click();
-    await expect(page).toHaveURL(/\/kn\/pricing\/$/);
-    await expect(page.locator('html')).toHaveAttribute('lang', 'kn-IN');
-
-    await page
-      .getByRole('link', { name: /Switch to English/ })
-      .first()
-      .click();
-    await expect(page).toHaveURL(/\/pricing\/$/);
-    await expect(page.locator('html')).toHaveAttribute('lang', 'en-IN');
+  test('is hidden while only English is published', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.getByRole('link', { name: /ಕನ್ನಡ/ })).toHaveCount(0);
   });
 });
 
@@ -143,20 +146,14 @@ test.describe('home page interactions', () => {
     await expect(second).toHaveAttribute('open', '');
   });
 
-  test('chat demo can be paused (animation control)', async ({ page, isMobile }) => {
-    test.skip(!!isMobile, 'same component; checked on desktop');
+  test('"See how it works" opens the How it works page', async ({ page }) => {
     await page.goto('/');
-    const chat = page.locator('[data-chat]');
-    await expect(chat).toHaveClass(/chat-anim/);
-    await page.getByRole('button', { name: /Pause animation/i }).click();
-    await expect(chat).not.toHaveClass(/chat-anim/);
-  });
-
-  test('"See how it works" scrolls to the how-it-works section', async ({ page }) => {
-    await page.goto('/');
-    await page.getByRole('link', { name: /See how it works/ }).click();
-    await expect(page).toHaveURL(/#how$/);
-    await expect(page.locator('#how')).toBeInViewport();
+    await page
+      .getByRole('link', { name: /See how it works/ })
+      .first()
+      .click();
+    await expect(page).toHaveURL(/\/how-it-works\/$/);
+    await expect(page.locator('h1')).toBeVisible();
   });
 });
 
@@ -181,9 +178,9 @@ test.describe('mobile menu', () => {
     expect(menu.y + menu.height).toBeGreaterThanOrEqual(viewport.height - 2);
     expect(menu.width).toBe(viewport.width);
 
-    // How it works, Pricing, About, Contact, Join free pilot
+    // 9 page links plus the Join free pilot button
     const links = page.locator('#mobile-menu a');
-    await expect(links).toHaveCount(5);
+    await expect(links).toHaveCount(10);
     for (const link of await links.all()) {
       await expect(link).toBeInViewport({ ratio: 1 });
       const onTop = await link.evaluate((el) => {
@@ -195,10 +192,7 @@ test.describe('mobile menu', () => {
     }
   }
 
-  for (const { name, path, button } of [
-    { name: 'English', path: '/', button: /Open menu/ },
-    { name: 'Kannada', path: '/kn/', button: /ಮೆನು ತೆರೆಯಿರಿ/ },
-  ]) {
+  for (const { name, path, button } of [{ name: 'English', path: '/', button: /Open menu/ }]) {
     test(`${name}: fills the screen at the top of the page`, async ({ page }) => {
       await page.goto(path);
       await page.getByRole('button', { name: button }).click();
@@ -231,5 +225,92 @@ test.describe('mobile menu', () => {
       .click();
     await expect(page).toHaveURL(/\/pricing\/$/);
     await expect(page.locator('#mobile-menu')).toBeHidden();
+  });
+});
+
+/**
+ * Truth rules (see docs/claims-register.md). These fail the build if a claim the app cannot back up
+ * ever reappears on the site, or if a placeholder becomes visible.
+ */
+test.describe('truth rules', () => {
+  const FORBIDDEN: [RegExp, string][] = [
+    [/no new app/i, 'old "no new app" story'],
+    [/whatsapp voice assistant/i, 'old product description'],
+    [/just speak,? on whatsapp/i, 'old headline'],
+    [/₹\s?149|₹\s?299/, 'invented price'],
+    [/300 entries/i, 'invented plan limit'],
+    [/cookieless analytics|we use analytics/i, 'analytics claim (none installed)'],
+    [/hindi/i, 'Hindi voice claim (voice is Kannada only)'],
+    [/play store badge|get it on google play/i, 'Play Store badge (no listing yet)'],
+    [/\[[^\]]*(todo|placeholder|to be added|founder)[^\]]*\]/i, 'visible placeholder'],
+    [/lorem ipsum/i, 'filler text'],
+  ];
+
+  for (const slug of SLUGS) {
+    test(`/${slug} makes no claim the app cannot back up`, async ({ page }) => {
+      await page.goto('/' + slug);
+      const text = await page.locator('body').innerText();
+      for (const [pattern, why] of FORBIDDEN) {
+        expect(text, `${why} found on /${slug}`).not.toMatch(pattern);
+      }
+    });
+  }
+
+  test('voice is always described as in testing', async ({ page }) => {
+    await page.goto('/voice/');
+    await expect(page.locator('body')).toContainText(/in testing/i);
+    await expect(page.locator('body')).toContainText(/check/i);
+  });
+
+  test('the download page says the app is not on the Play Store yet', async ({ page }) => {
+    await page.goto('/download/');
+    await expect(page.locator('body')).toContainText(/not on the Play Store yet/i);
+  });
+
+  test('pricing shows no prices', async ({ page }) => {
+    await page.goto('/pricing/');
+    await expect(page.locator('body')).toContainText(/free during the pilot/i);
+    expect(await page.locator('body').innerText()).not.toMatch(/₹\s?\d/);
+  });
+});
+
+test.describe('links and discoverability', () => {
+  test('every internal link on every page resolves', async ({ page, request }) => {
+    const seen = new Set<string>();
+    for (const slug of SLUGS) {
+      await page.goto('/' + slug);
+      const hrefs = await page.$$eval('a[href^="/"]', (as) =>
+        as.map((a) => (a as HTMLAnchorElement).getAttribute('href')!),
+      );
+      hrefs.forEach((h) => seen.add(h.split('#')[0]));
+    }
+    for (const href of seen) {
+      const res = await request.get(href);
+      expect(res.status(), `broken link ${href}`).toBeLessThan(400);
+    }
+  });
+
+  test('home has a share image and structured data without price or rating', async ({ page, request }) => {
+    await page.goto('/');
+    const og = await page.locator('meta[property="og:image"]').getAttribute('content');
+    expect(og).toContain('/og/og-default.png');
+    expect((await request.get('/og/og-default.png')).status()).toBe(200);
+
+    const blocks = await page.$$eval('script[type="application/ld+json"]', (s) =>
+      s.map((x) => x.textContent ?? ''),
+    );
+    const text = blocks.join(' ');
+    expect(text).toContain('SoftwareApplication');
+    expect(text).not.toMatch(/aggregateRating|ratingValue|reviewCount|"price"|offers/);
+  });
+
+  test('help page lists at least 12 questions with matching FAQ data', async ({ page }) => {
+    await page.goto('/help/');
+    const count = await page.locator('details').count();
+    expect(count).toBeGreaterThanOrEqual(12);
+    const ld = await page.$$eval('script[type="application/ld+json"]', (s) =>
+      s.map((x) => x.textContent ?? '').join(' '),
+    );
+    expect((ld.match(/"@type":"Question"/g) ?? []).length).toBe(count);
   });
 });

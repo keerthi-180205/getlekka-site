@@ -1,10 +1,14 @@
-# GetLekka — website
+# GetLekka: website
 
-Bilingual (English + ಕನ್ನಡ) marketing website for **GetLekka**, a WhatsApp voice credit-book assistant for small shops in Karnataka. A shop owner sends a voice note in Kannada, Hindi or English; GetLekka records the credit and payments, shows who owes what, and prepares payment reminders.
+The marketing website for **GetLekka**, an Android app that helps small shops in Karnataka keep their **credit book,
+bills, stock and supplier dues** in one place. It works without internet, and bills and reminders are shared from the
+owner's own WhatsApp. Kannada voice entry is in testing.
 
-> **Status: prototype.** A free pilot is _starting soon_. The product is in testing, so the site must not claim that shops are using it. See [Content rules](#content-rules).
+> **Status: prototype.** A free pilot is being prepared. The app is not on the Play Store yet. The website may only say
+> what the app really does: every claim is listed in [`docs/claims-register.md`](docs/claims-register.md) and the build
+> fails if a forbidden claim (a price, "no app", WhatsApp voice assistant, Hindi voice, analytics...) reappears.
 
-This repo is the website only (a static export). The WhatsApp bot itself lives elsewhere.
+The app itself lives in the separate `getlekka-app` project. This repo is the website only (a static export).
 
 ## Tech stack
 

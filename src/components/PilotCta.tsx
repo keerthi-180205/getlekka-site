@@ -1,11 +1,11 @@
 import { useLocale, useTranslations } from 'next-intl';
-import { Mic, Sparkles } from 'lucide-react';
 import { ButtonLink } from './ui/Button';
 import { pagePath } from '@/lib/paths';
 
-export default function FinalCTASection() {
+/** The closing call to action: join the free pilot. */
+export default function PilotCta() {
   const locale = useLocale();
-  const t = useTranslations('finalCta');
+  const t = useTranslations('pilotCta');
 
   return (
     <section className="bg-surface px-4 pb-16 pt-6 sm:px-6 md:pb-24">
@@ -19,25 +19,18 @@ export default function FinalCTASection() {
           aria-hidden="true"
           className="absolute -bottom-24 -right-16 -z-10 h-72 w-72 rounded-full bg-brand-amber/30 blur-3xl"
         />
-        <span
-          aria-hidden="true"
-          className="absolute -right-4 -top-10 -z-10 select-none font-display text-[16rem] font-extrabold leading-none text-white/[0.04]"
-        >
-          ₹
-        </span>
-
-        <span className="mx-auto inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-primary-fixed ring-1 ring-white/15">
-          <Sparkles className="h-4 w-4 text-brand-amber" aria-hidden="true" />
-          {t('badge')}
-        </span>
-        <h2 className="mx-auto mt-6 max-w-3xl font-display text-balance text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+        <h2 className="mx-auto max-w-3xl font-display text-balance text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
           {t('heading')}
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-primary-fixed/85">{t('sub')}</p>
-
         <div className="mt-9 flex justify-center">
-          <ButtonLink href={pagePath(locale, 'pilot')} variant="amber" size="lg" className="w-full sm:w-auto">
-            <Mic className="h-5 w-5" aria-hidden="true" />
+          <ButtonLink
+            href={pagePath(locale, 'pilot')}
+            variant="amber"
+            size="lg"
+            arrow
+            className="w-full sm:w-auto"
+          >
             {t('button')}
           </ButtonLink>
         </div>

@@ -28,10 +28,19 @@ export default function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
+  // Desktop bar links; the mobile menu adds `moreLinks` too.
   const links = [
-    { href: `${pagePath(locale)}#how`, label: nav('howItWorks'), page: '' },
+    { href: pagePath(locale, 'features'), label: nav('features'), page: 'features' },
+    { href: pagePath(locale, 'how-it-works'), label: nav('howItWorks'), page: 'how-it-works' },
+    { href: pagePath(locale, 'voice'), label: nav('voice'), page: 'voice' },
     { href: pagePath(locale, 'pricing'), label: nav('pricing'), page: 'pricing' },
+    { href: pagePath(locale, 'help'), label: nav('help'), page: 'help' },
+  ];
+  const moreLinks = [
+    { href: pagePath(locale, 'for-shops'), label: nav('forShops'), page: 'for-shops' },
+    { href: pagePath(locale, 'download'), label: nav('download'), page: 'download' },
     { href: pagePath(locale, 'about'), label: nav('about'), page: 'about' },
+    { href: pagePath(locale, 'contact'), label: nav('contact'), page: 'contact' },
   ];
   const pilotHref = pagePath(locale, 'pilot');
 
@@ -124,26 +133,18 @@ export default function Header() {
           className="fixed inset-x-0 bottom-0 top-16 z-50 flex flex-col overflow-y-auto bg-surface px-4 pb-8 pt-4 md:hidden"
         >
           <nav aria-label={nav('mainNav')} className="flex flex-1 flex-col gap-1">
-            {links.map((l) => (
+            {[...links, ...moreLinks].map((l) => (
               <Link
                 key={l.label}
                 href={l.href}
                 onClick={() => setOpen(false)}
                 aria-current={isCurrent(l.page) ? 'page' : undefined}
-                className="flex min-h-[60px] items-center justify-between rounded-2xl px-4 font-display text-xl font-bold text-primary transition-colors hover:bg-primary/5"
+                className="flex min-h-[52px] items-center justify-between rounded-2xl px-4 font-display text-lg font-bold text-primary transition-colors hover:bg-primary/5"
               >
                 {l.label}
                 <ArrowRight className="h-5 w-5 text-brand-green" aria-hidden="true" />
               </Link>
             ))}
-            <Link
-              href={pagePath(locale, 'contact')}
-              onClick={() => setOpen(false)}
-              className="flex min-h-[60px] items-center justify-between rounded-2xl px-4 font-display text-xl font-bold text-primary transition-colors hover:bg-primary/5"
-            >
-              {nav('contact')}
-              <ArrowRight className="h-5 w-5 text-brand-green" aria-hidden="true" />
-            </Link>
           </nav>
           <ButtonLink href={pilotHref} size="lg" arrow onClick={() => setOpen(false)} className="w-full">
             {common('joinPilot')}

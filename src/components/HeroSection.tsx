@@ -1,34 +1,30 @@
 import { useLocale, useTranslations } from 'next-intl';
-import { CheckCircle2, ChevronDown } from 'lucide-react';
+import { CheckCircle2, Undo2, WifiOff } from 'lucide-react';
 import { ButtonLink } from './ui/Button';
-import PhoneChatMockup from './PhoneChatMockup';
+import PhoneFrame from './phone/PhoneFrame';
 import { pagePath } from '@/lib/paths';
 
+/** The first screen of the home page: the promise, two buttons, and the app on two phones. */
 export default function HeroSection() {
   const locale = useLocale();
   const t = useTranslations('hero');
+  const common = useTranslations('common');
   const points = t.raw('points') as string[];
 
   return (
     <section className="hero-bg relative isolate overflow-x-clip">
       <div aria-hidden="true" className="ledger-grid absolute inset-0 -z-10" />
-
-      <div className="container-x pb-16 pt-8 sm:pt-12 lg:pb-28 lg:pt-20">
+      <div className="container-x pb-16 pt-8 sm:pt-12 lg:pb-24 lg:pt-16">
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-8">
-          {/* Copy */}
-          <div className="animate-fade-up text-center lg:col-span-7 lg:text-left">
+          <div className="animate-fade-up text-center lg:col-span-6 lg:text-left">
             <span className="inline-flex items-center gap-2.5 rounded-full bg-white px-4 py-2 text-sm font-semibold text-primary shadow-float ring-1 ring-primary/10">
-              <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-amber opacity-70" />
-                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-brand-amber" />
-              </span>
+              <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-brand-amber" />
               {t('badge')}
             </span>
 
-            <h1 className="hero-title mt-6 font-display text-balance text-[2.1rem] font-extrabold leading-[1.18] tracking-[-0.02em] text-primary sm:text-5xl lg:text-[3.6rem]">
+            <h1 className="hero-title mt-6 font-display text-balance text-[2.1rem] font-extrabold leading-[1.15] tracking-[-0.02em] text-primary sm:text-5xl lg:text-[3.4rem]">
               {t('titleLead')}{' '}
-              {/* the highlighted sentence starts on its own line so the marker stays tidy */}
-              <span className="mt-1 block">
+              <span className="block">
                 <span className="box-decoration-clone bg-[linear-gradient(transparent_62%,rgba(242,169,59,0.55)_62%)] px-1 -mx-1">
                   {t('titleAccent')}
                 </span>
@@ -43,12 +39,8 @@ export default function HeroSection() {
               <ButtonLink href={pagePath(locale, 'pilot')} size="lg" arrow>
                 {t('ctaPrimary')}
               </ButtonLink>
-              <ButtonLink href="#how" variant="secondary" size="lg">
+              <ButtonLink href={pagePath(locale, 'how-it-works')} variant="secondary" size="lg">
                 {t('ctaSecondary')}
-                <ChevronDown
-                  className="h-4 w-4 transition-transform group-hover:translate-y-0.5"
-                  aria-hidden="true"
-                />
               </ButtonLink>
             </div>
 
@@ -63,11 +55,40 @@ export default function HeroSection() {
                 </li>
               ))}
             </ul>
+            <p className="mt-5 text-sm text-muted">{common('androidNote')}</p>
           </div>
 
-          {/* Phone */}
-          <div className="animate-fade-up [animation-delay:150ms] lg:col-span-5">
-            <PhoneChatMockup />
+          <div className="animate-fade-up [animation-delay:150ms] lg:col-span-6">
+            <div className="relative mx-auto flex max-w-[520px] justify-center">
+              <PhoneFrame
+                screen="customer"
+                alt="Customer page of the app: Suresh Kumar owes ₹1,100, with Give credit and Receive buttons and a history list (illustration)"
+                className="absolute left-14 top-14 hidden -rotate-6 scale-[0.82] opacity-95 sm:block"
+              />
+              <PhoneFrame
+                screen="home"
+                alt="Home screen of the app showing the total to receive, today's sales and quick actions (illustration)"
+                className="relative z-10 sm:ml-32"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute -right-6 bottom-28 z-20 hidden animate-float items-center gap-2.5 rounded-2xl bg-white p-2.5 pr-4 shadow-lift ring-1 ring-primary/5 lg:flex"
+              >
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-brand-amber">
+                  <WifiOff className="h-5 w-5" />
+                </span>
+                <span className="text-sm font-bold text-primary">{t('chipOffline')}</span>
+              </div>
+              <div
+                aria-hidden="true"
+                className="absolute -left-2 bottom-4 z-20 hidden animate-float-slow items-center gap-2.5 rounded-2xl bg-white p-2.5 pr-4 shadow-lift ring-1 ring-primary/5 lg:flex"
+              >
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-amber/25 text-gold">
+                  <Undo2 className="h-5 w-5" />
+                </span>
+                <span className="text-sm font-bold text-primary">{t('chipUndo')}</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>

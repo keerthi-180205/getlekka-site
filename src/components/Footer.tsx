@@ -12,11 +12,22 @@ export default function Footer() {
 
   const columns = [
     {
-      title: footer('navigation'),
+      title: footer('product'),
       links: [
+        { href: pagePath(locale, 'features'), label: nav('features') },
+        { href: pagePath(locale, 'how-it-works'), label: nav('howItWorks') },
+        { href: pagePath(locale, 'voice'), label: nav('voice') },
+        { href: pagePath(locale, 'for-shops'), label: nav('forShops') },
         { href: pagePath(locale, 'pricing'), label: nav('pricing') },
+        { href: pagePath(locale, 'download'), label: nav('download') },
+      ],
+    },
+    {
+      title: footer('company'),
+      links: [
         { href: pagePath(locale, 'about'), label: nav('about') },
         { href: pagePath(locale, 'pilot'), label: nav('pilot') },
+        { href: pagePath(locale, 'help'), label: nav('help') },
         { href: pagePath(locale, 'contact'), label: nav('contact') },
       ],
     },
@@ -39,7 +50,7 @@ export default function Footer() {
 
       <div className="container-x pb-28 pt-14 md:pb-10 md:pt-20">
         <div className="grid gap-12 md:grid-cols-12">
-          <div className="md:col-span-6">
+          <div className="md:col-span-5">
             <Link
               href={pagePath(locale)}
               aria-label={common('brandName')}
@@ -61,7 +72,7 @@ export default function Footer() {
           </div>
 
           {columns.map((col) => (
-            <nav key={col.title} aria-label={col.title} className="md:col-span-3">
+            <nav key={col.title} aria-label={col.title} className="md:col-span-2">
               <h2 className="eyebrow text-primary-fixed-dim">{col.title}</h2>
               <ul className="mt-5 space-y-1">
                 {col.links.map((l) => (
@@ -85,7 +96,7 @@ export default function Footer() {
             <MapPin className="h-4 w-4 text-brand-amber" aria-hidden="true" />
             {common('madeIn')}
           </p>
-          <p>{footer('builtFor')}</p>
+          <p>{footer('status')}</p>
         </div>
       </div>
     </footer>

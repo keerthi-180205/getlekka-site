@@ -1,0 +1,10 @@
+# generated / vendored
+.next
+out
+node_modules
+package-lock.json
+# design-tool exports and working docs: leave exactly as written
+code.html
+DESIGN.md
+planner.md
+copy-for-review.md

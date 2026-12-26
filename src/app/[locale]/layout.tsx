@@ -3,6 +3,7 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import { NextIntlClientProvider } from 'next-intl';
 import { Inter, Noto_Sans_Kannada, Plus_Jakarta_Sans } from 'next/font/google';
 import '@/styles/globals.css';
+import { ENABLED_LOCALES, HREFLANG, isEnabledLocale } from '@/lib/locales';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -27,7 +28,7 @@ const notoKannada = Noto_Sans_Kannada({
 const CLIENT_NAMESPACES = ['common', 'nav', 'pilotPage', 'contactPage', 'forms'] as const;
 
 export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'kn' }];
+  return ENABLED_LOCALES.map((locale) => ({ locale }));
 }
 
 export default async function LocaleLayout({
@@ -39,7 +40,7 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
 
-  if (locale !== 'en' && locale !== 'kn') {
+  if (!isEnabledLocale(locale)) {
     notFound();
   }
 
@@ -49,10 +50,7 @@ export default async function LocaleLayout({
   const common = await getTranslations({ locale, namespace: 'common' });
 
   return (
-    <html
-      lang={locale === 'kn' ? 'kn-IN' : 'en-IN'}
-      className={`${inter.variable} ${display.variable} ${notoKannada.variable}`}
-    >
+    <html lang={HREFLANG[locale]} className={`${inter.variable} ${display.variable} ${notoKannada.variable}`}>
       <body className="bg-surface text-on-surface antialiased min-h-screen flex flex-col font-sans">
         <a
           href="#main"

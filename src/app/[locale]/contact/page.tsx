@@ -26,7 +26,10 @@ export default async function ContactPage({ params }: Props) {
           <div className="lg:col-span-5">
             <div className="on-dark relative isolate overflow-hidden rounded-[2rem] bg-primary p-7 text-white shadow-lift sm:p-10 lg:sticky lg:top-28">
               <div aria-hidden="true" className="ledger-grid-light absolute inset-0 -z-10" />
-              <div aria-hidden="true" className="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-brand-green/40 blur-3xl" />
+              <div
+                aria-hidden="true"
+                className="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-brand-green/40 blur-3xl"
+              />
 
               <h1 className="font-display text-balance text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
                 {t('title')}

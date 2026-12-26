@@ -1,17 +1,17 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { buildMetadata, SITE_URL } from '@/lib/seo';
 import PageShell from '@/components/PageShell';
 import HeroSection from '@/components/HeroSection';
-import BuiltForStrip from '@/components/BuiltForStrip';
 import ProblemSection from '@/components/ProblemSection';
 import HowItWorksSection from '@/components/HowItWorksSection';
-import FeaturesSection from '@/components/FeaturesSection';
-import LanguagesStrip from '@/components/LanguagesStrip';
+import FeatureShowcase from '@/components/FeatureShowcase';
+import VoiceSection from '@/components/VoiceSection';
 import TrustSection from '@/components/TrustSection';
-import PricingTeaserSection from '@/components/PricingTeaserSection';
+import ShopsGrid from '@/components/ShopsGrid';
 import FAQSection from '@/components/FAQSection';
-import FinalCTASection from '@/components/FinalCTASection';
+import PilotCta from '@/components/PilotCta';
+import JsonLd from '@/components/JsonLd';
+import { buildMetadata, organizationJsonLd, softwareJsonLd } from '@/lib/seo';
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -20,48 +20,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildMetadata(locale, '');
 }
 
+/** Home: promise, problem, how it works, the five features, voice (in testing), trust, shop types, pilot call to action, FAQ. */
 export default async function HomePage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const f = await getTranslations({ locale, namespace: 'faq' });
   const common = await getTranslations({ locale, namespace: 'common' });
-
-  const jsonLd = [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'Organization',
-      name: 'GetLekka',
-      url: SITE_URL,
-      logo: `${SITE_URL}/logo.svg`,
-      email: common('email'),
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [1, 2, 3, 4, 5, 6].map((n) => ({
-        '@type': 'Question',
-        name: f(`q${n}`),
-        acceptedAnswer: { '@type': 'Answer', text: f(`a${n}`) },
-      })),
-    },
-  ];
+  const meta = await getTranslations({ locale, namespace: 'meta' });
 
   return (
     <PageShell stickyCta>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
-      />
+      <JsonLd data={[organizationJsonLd(common('email')), softwareJsonLd(meta('home.description'))]} />
       <HeroSection />
-      <BuiltForStrip />
       <ProblemSection />
       <HowItWorksSection />
-      <FeaturesSection />
-      <LanguagesStrip />
+      <FeatureShowcase />
+      <VoiceSection />
       <TrustSection />
-      <PricingTeaserSection />
-      <FAQSection />
-      <FinalCTASection />
+      <ShopsGrid />
+      <PilotCta />
+      <FAQSection limit={6} />
     </PageShell>
   );
 }

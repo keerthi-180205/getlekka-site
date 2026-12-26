@@ -1,18 +1,13 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { ArrowLeftRight, Gift, KeyRound, Send, ShieldCheck, Trash2 } from 'lucide-react';
+import { Gift, Send, ShieldCheck, Smartphone, Trash2 } from 'lucide-react';
 import PageShell from '@/components/PageShell';
 import PilotForm from '@/components/PilotForm';
 import { buildMetadata } from '@/lib/seo';
 
 type Props = { params: Promise<{ locale: string }> };
 
-const POINTS = [
-  { key: 'p1', icon: KeyRound },
-  { key: 'p2', icon: ArrowLeftRight },
-  { key: 'p3', icon: Send },
-  { key: 'p4', icon: Trash2 },
-] as const;
+const ICONS = [ShieldCheck, Smartphone, Send, Trash2];
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -24,6 +19,7 @@ export default async function PilotPage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'pilotPage' });
   const trust = await getTranslations({ locale, namespace: 'trust' });
+  const points = trust.raw('points') as { title: string; desc: string }[];
   const common = await getTranslations({ locale, namespace: 'common' });
 
   return (
@@ -35,7 +31,10 @@ export default async function PilotPage({ params }: Props) {
           <div className="lg:col-span-5">
             <div className="on-dark relative isolate overflow-hidden rounded-[2rem] bg-primary p-7 text-white shadow-lift sm:p-10 lg:sticky lg:top-28">
               <div aria-hidden="true" className="ledger-grid-light absolute inset-0 -z-10" />
-              <div aria-hidden="true" className="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-brand-green/40 blur-3xl" />
+              <div
+                aria-hidden="true"
+                className="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-brand-green/40 blur-3xl"
+              />
 
               <div className="flex flex-wrap gap-2">
                 <span className="inline-flex items-center gap-2 rounded-full bg-brand-amber px-3.5 py-1.5 text-sm font-bold text-primary">
@@ -57,14 +56,20 @@ export default async function PilotPage({ params }: Props) {
                   {trust('tag')}
                 </p>
                 <ul className="mt-4 space-y-4">
-                  {POINTS.map(({ key, icon: Icon }) => (
-                    <li key={key} className="flex items-start gap-3">
-                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-brand-amber ring-1 ring-white/10">
-                        <Icon className="h-[1.1rem] w-[1.1rem]" aria-hidden="true" />
-                      </span>
-                      <span className="pt-1 leading-snug text-white/95">{trust(key)}</span>
-                    </li>
-                  ))}
+                  {points.map(({ title, desc }, i) => {
+                    const Icon = ICONS[i];
+                    return (
+                      <li key={title} className="flex items-start gap-3">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-brand-amber ring-1 ring-white/10">
+                          <Icon className="h-[1.1rem] w-[1.1rem]" aria-hidden="true" />
+                        </span>
+                        <span className="pt-1 leading-snug text-white/95">
+                          <span className="block font-bold">{title}</span>
+                          {desc}
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ul>
                 <p className="mt-6 text-sm text-primary-fixed/75">{t('safeNote')}</p>
               </div>

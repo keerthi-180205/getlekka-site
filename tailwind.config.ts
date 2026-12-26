@@ -21,6 +21,9 @@ const config: Config = {
         'brand-green-dark': '#165C3A',
         'brand-amber': '#F2A93B',
         gold: '#C99A45',
+        background: '#FBF9F2',
+        danger: '#B84040',
+        success: '#267A50',
         sage: '#E8EEE8',
         secondary: {
           DEFAULT: '#3d6655',

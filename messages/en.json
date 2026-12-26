@@ -1,223 +1,36 @@
 {
-  "common": {
-    "brandName": "GetLekka",
-    "tagline": "Speak. Get your Lekka ready.",
-    "taglineSub": "Being built to make everyday accounts simple for small shopkeepers in India.",
-    "joinPilot": "Join free pilot",
-    "seeHowItWorks": "See how it works",
-    "madeIn": "Made in Karnataka 🇮🇳",
-    "copyright": "© 2026 GetLekka. All rights reserved.",
-    "email": "getlekka.hello@gmail.com",
-    "plannedPricingNotice": "Planned pricing after pilot — may change",
-    "freeDuringPilot": "Free during the pilot",
-    "langSwitch": "ಕನ್ನಡ",
-    "backHome": "Back to Home",
-    "skipToContent": "Skip to content"
+  "forms": {
+    "required": "This field is required.",
+    "requiredSr": "required",
+    "errorSummary": "Please fix the highlighted fields.",
+    "phoneInvalid": "Please enter a valid 10-digit mobile number.",
+    "consentRequired": "Please agree to the consent checkbox to proceed.",
+    "emailInvalid": "Please enter a valid email address.",
+    "selectOption": "Select an option",
+    "sendFailed": "Sorry, we couldn't send your details. Please try again, or email us at getlekka.hello@gmail.com."
   },
-  "nav": {
-    "howItWorks": "How it works",
-    "pricing": "Pricing",
-    "about": "About",
-    "pilot": "Join free pilot",
-    "contact": "Contact",
-    "privacy": "Privacy Policy",
-    "terms": "Terms of Service",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "mainNav": "Main navigation"
+  "notFound": {
+    "title": "This page went out for chai ☕",
+    "desc": "The page you are looking for doesn't exist or has moved.",
+    "homeBtn": "Back to Home",
+    "pilotBtn": "Join free pilot"
   },
-  "hero": {
-    "badge": "Free pilot starting soon · Karnataka",
-    "subtitle": "Credit you gave Suresh, money Raju paid you — just say it in your own words. GetLekka records it and tells you who owes how much. No new app. No book to write in. Your WhatsApp is enough.",
-    "ctaPrimary": "Join the free pilot",
-    "ctaSecondary": "See how it works",
-    "mockup": {
-      "title": "GetLekka",
-      "voiceNoteShopkeeper": "Suresh ne 650 ka saaman liya, Friday dega",
-      "voiceDuration": "0:04",
-      "botResponseTitle": "Saved ✅ Suresh: +₹650",
-      "botResponseDue": "Total due: ₹1,100 · by Friday",
-      "undo": "Undo",
-      "questionShopkeeper": "Kaun kaun dena hai?",
-      "botResponseSummary": "5 customers owe you ₹3,200.",
-      "online": "online",
-      "ariaLabel": "Example WhatsApp chat with GetLekka (illustration)",
-      "caption": "An illustrative example of how the product works.",
-      "pause": "Pause animation",
-      "play": "Play animation"
-    },
-    "titleLead": "No more worrying about credit entries.",
-    "titleAccent": "Just speak, on WhatsApp.",
-    "points": [
-      "Speak in Kannada, Hindi or English",
-      "Free during the pilot",
-      "Your accounts stay in your control"
-    ]
-  },
-  "problem": {
-    "tag": "THE PROBLEM",
-    "heading": "Running the shop is hard work already. Why worry about credit books too?",
-    "intro": "So many transactions happen in your shop every day. Remembering all of them is not easy.",
-    "card1Title": "Writing accounts takes time",
-    "card1Desc": "Opening the book, finding the name and writing the amount, in the middle of work, is hard.",
-    "card2Title": "Small dues add up to big amounts",
-    "card2Desc": "₹100 today, ₹250 tomorrow, ₹500 another day. Small amounts add up, and you may not notice how much.",
-    "card3Title": "Confusion about who owes what",
-    "card3Desc": "Finding old entries, remembering past payments and telling customers their dues all take time.",
-    "closing": "Give more time to your business. Make your accounts simple."
-  },
-  "howItWorks": {
-    "tag": "HOW IT WORKS",
-    "heading": "Using GetLekka is simple — just speak.",
-    "step1Tag": "Step 1",
-    "step1Title": "Say it in your own words",
-    "step1Desc": "Send a WhatsApp voice message when you give credit or receive money. Example: \"Mahesh ne 500 de diya.\"",
-    "step2Tag": "Step 2",
-    "step2Title": "GetLekka records it",
-    "step2Desc": "GetLekka understands your note and records it in the right customer's account. It shows you the amount recorded and the new balance. If something is wrong, check the entry and tap Undo.",
-    "step3Tag": "Step 3",
-    "step3Title": "Know who owes what",
-    "step3Desc": "Ask \"Who owes how much?\" and get all customer balances in one message. You can also get a payment reminder ready, and send it yourself from your own WhatsApp."
-  },
-  "features": {
-    "tag": "EVERYTHING YOU NEED",
-    "heading": "Simple tools for your shop's everyday accounts.",
-    "f1Title": "Voice credit book",
-    "f1Desc": "Instead of opening a book and writing, just speak. Record your accounts in Kannada, Hindi, English or a mix.",
-    "f2Title": "Payment reminders",
-    "f2Desc": "See who owes how much, and get a ready message with the amount and your UPI ID. Check it, then send it from your own WhatsApp.",
-    "f3Title": "Day-end calculator",
-    "f3Desc": "Say the day's amounts one by one. GetLekka adds them up and shows the total.",
-    "f4Title": "9 PM summary",
-    "f4Desc": "No need to keep checking the day's accounts. See the day's sales, credit given, money collected and pending dues in one summary.",
-    "f5Title": "Easy to correct",
-    "f5Desc": "Check every recorded entry. If something is wrong, tap Undo to take it back.",
-    "f6Title": "Everything inside WhatsApp",
-    "f6Desc": "No new app to download. Talk to GetLekka in the WhatsApp you already use."
-  },
-  "languagesStrip": {
-    "heading": "Speak in your language. GetLekka understands.",
-    "note": "More Indian languages coming later.",
-    "pills": [
-      "ಕನ್ನಡ",
-      "हिंदी",
-      "English",
-      "Mix"
-    ],
-    "sub": "You don't need to learn a new language to keep accounts. Speak the way you talk every day."
-  },
-  "trust": {
-    "tag": "TRUST & SAFETY",
-    "heading": "Your shop's accounts. Your control.",
-    "intro": "Trust matters when money is involved. That is why GetLekka only helps you keep records.",
-    "p1Title": "We don't need your UPI PIN.",
-    "p1": "We will never ask for your UPI PIN, OTP or bank password. Only your UPI ID is needed, to show in payment reminders.",
-    "p2Title": "Your money stays with you.",
-    "p2": "GetLekka never moves money on your behalf. It is only a tool to help you keep accounts and track dues.",
-    "p3Title": "You decide what gets sent.",
-    "p3": "GetLekka prepares the payment reminder. You check it and send it yourself.",
-    "p4Title": "We respect your information.",
-    "p4": "How your accounts data is collected and used is explained clearly in our Privacy Policy. You can ask us to delete your data at any time."
-  },
-  "pricingTeaser": {
-    "tag": "SIMPLE PLANS",
-    "heading": "Simple pricing for small shops. No confusion.",
-    "badge": "Free during the pilot",
-    "notice": "Planned after pilot · may change",
-    "basicTitle": "Basic",
-    "basicPrice": "₹149",
-    "basicPeriod": "/month",
-    "proTitle": "Pro",
-    "proPrice": "₹299",
-    "proPeriod": "/month",
-    "viewPricing": "View detailed pricing plans",
-    "plannedTag": "Planned",
-    "intro": "The free pilot in Karnataka is starting soon. We want to learn from the first pilot shops and improve GetLekka for your needs.",
-    "basicFeatures": [
-      "Up to 300 entries/month",
-      "Voice credit book in 3 languages",
-      "Customer balances at a glance",
-      "Polite payment reminders",
-      "Day-end calculator & 9 PM summary"
-    ],
-    "proFeatures": [
-      "Unlimited entries",
-      "Everything in Basic",
-      "Priority support"
-    ]
-  },
-  "faq": {
-    "tag": "FREQUENTLY ASKED QUESTIONS",
-    "heading": "Simple answers to your questions.",
-    "q1": "Do I need to install a new app?",
-    "a1": "No. GetLekka is designed to work through WhatsApp. There is nothing new to download.",
-    "q2": "Can I speak in Kannada?",
-    "a2": "Yes. You can speak in Kannada, Hindi or English, and you can mix them.",
-    "q3": "What if it records something wrong?",
-    "a3": "Check the recorded entry. If something is wrong, tap Undo to take it back.",
-    "q4": "Is my shop's account information safe?",
-    "a4": "We explain how we collect and use your information in our Privacy Policy. We never need your UPI PIN, OTP or bank password. You can ask us to delete your data at any time.",
-    "q5": "Will GetLekka message my customers directly?",
-    "a5": "No. GetLekka prepares the payment reminder. You check it and send it from your own WhatsApp.",
-    "q6": "How much does GetLekka cost?",
-    "a6": "It is free during the pilot. Planned prices after the pilot are Basic ₹149 and Pro ₹299 per month, and may change.",
-    "moreTitle": "Still have a question?"
-  },
-  "finalCta": {
-    "heading": "Ready to make your shop's accounts simpler?",
-    "sub": "Stop searching book pages for credit entries. Just speak — GetLekka helps you keep your accounts. Be one of the first pilot shops in Karnataka.",
-    "button": "Join the free pilot",
-    "badge": "Karnataka Pilot",
-    "note": "Free use and direct help during the pilot."
-  },
-  "pricingPage": {
-    "title": "Simple, honest pricing",
-    "banner": "Free for all pilot shops in Karnataka.",
-    "plannedBadge": "Planned pricing after pilot — may change",
-    "firstMonthFree": "First month free after pilot. No credit card required for the pilot.",
-    "faqHeading": "Pricing FAQs",
-    "faq1Q": "What counts as an entry?",
-    "faq1A": "Details will be shared before paid plans start.",
-    "faq2Q": "Can I cancel anytime?",
-    "faq2A": "Yes, you will have complete freedom to cancel or export your data at any time.",
-    "faq3Q": "Is GST included?",
-    "faq3A": "Details will be shared before paid plans start.",
-    "basicTitle": "Basic",
-    "basicPrice": "₹149",
-    "basicPeriod": "/month",
-    "basicFeatures": [
-      "Up to 300 entries/month",
-      "Voice credit book",
-      "Payment reminders",
-      "Day-end calculator",
-      "9 PM summary"
-    ],
-    "proTitle": "Pro",
-    "proPrice": "₹299",
-    "proPeriod": "/month",
-    "proFeatures": [
-      "Unlimited entries",
-      "Everything in Basic",
-      "Priority support"
-    ],
-    "cta": "Join the free pilot"
-  },
-  "aboutPage": {
-    "title": "About GetLekka",
-    "missionTag": "OUR MISSION",
-    "mission": "Help every small shop keep its accounts by simply speaking.",
-    "storyHeading": "Why we are building GetLekka",
-    "storyP1": "Small shops are the backbone of our neighborhoods in Karnataka and across India. Yet shopkeepers spend hours after exhausting 12-hour days balancing paper books or struggling with complex accounting software.",
-    "storyP2": "We believe technology should adapt to how people actually work, not the other way around. By bringing voice-based bookkeeping directly onto WhatsApp, GetLekka makes credit tracking as simple as talking to a neighbor.",
-    "locationBadge": "Proudly built in Karnataka 🇮🇳",
-    "storyP3": "[Founder's own story — to be added by Keerthi.]",
-    "ctaHeading": "Want to try it in your shop?",
-    "ctaButton": "Join the free pilot",
-    "contactLink": "Partners, mentors and press — contact us"
+  "contactPage": {
+    "title": "Contact GetLekka",
+    "subtitle": "For mentors, incubators, partners, press, or questions about our pilot.",
+    "nameLabel": "Your name",
+    "emailLabel": "Email address",
+    "orgLabel": "Organisation / Company",
+    "messageLabel": "Message",
+    "submitBtn": "Send Message",
+    "submitting": "Sending...",
+    "successTitle": "Message sent!",
+    "successMessage": "Thank you. We'll get back to you shortly at your email address.",
+    "directEmailNotice": "Or email us directly at"
   },
   "pilotPage": {
     "title": "Join the Free GetLekka Pilot",
-    "subtitle": "We are inviting selected shops across Karnataka to experience voice bookkeeping on WhatsApp for free.",
+    "subtitle": "We are inviting selected shops in Karnataka to try the GetLekka Android app for free.",
     "nameLabel": "Your name",
     "namePlaceholder": "e.g. Ramesh Kumar",
     "shopNameLabel": "Shop name",
@@ -249,126 +62,517 @@
     "submitBtn": "Apply for Free Pilot",
     "submitting": "Submitting...",
     "successTitle": "Thank you for applying!",
-    "successMessage": "We'll contact you on WhatsApp within 3 days.",
+    "successMessage": "We will contact you on WhatsApp soon.",
     "backHome": "Back to Home",
     "badge": "Karnataka Pilot",
     "safeNote": "We only use your details to contact you about the pilot."
   },
-  "contactPage": {
-    "title": "Contact GetLekka",
-    "subtitle": "For mentors, incubators, partners, press, or questions about our pilot.",
-    "nameLabel": "Your name",
-    "emailLabel": "Email address",
-    "orgLabel": "Organisation / Company",
-    "messageLabel": "Message",
-    "submitBtn": "Send Message",
-    "submitting": "Sending...",
-    "successTitle": "Message sent!",
-    "successMessage": "Thank you. We'll get back to you shortly at your email address.",
-    "directEmailNotice": "Or email us directly at"
+  "common": {
+    "brandName": "GetLekka",
+    "tagline": "One app for your whole shop.",
+    "taglineSub": "An Android app for small shops, being built in Karnataka.",
+    "joinPilot": "Join free pilot",
+    "seeHowItWorks": "See how it works",
+    "madeIn": "Made in Karnataka 🇮🇳",
+    "copyright": "© 2026 GetLekka. All rights reserved.",
+    "email": "getlekka.hello@gmail.com",
+    "freeDuringPilot": "Free during the pilot",
+    "backHome": "Back to Home",
+    "skipToContent": "Skip to content",
+    "androidNote": "Android app. Not on the Play Store yet."
   },
-  "notFound": {
-    "title": "This page went out for chai ☕",
-    "desc": "The page you are looking for doesn't exist or has moved.",
-    "homeBtn": "Back to Home",
-    "pilotBtn": "Join free pilot"
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How it works",
+    "voice": "Voice entry",
+    "forShops": "For shops",
+    "pricing": "Pricing",
+    "help": "Help",
+    "about": "About",
+    "contact": "Contact",
+    "download": "Download",
+    "pilot": "Join free pilot",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation"
+  },
+  "footer": {
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "status": "A prototype heading for a free pilot in Karnataka."
+  },
+  "hero": {
+    "badge": "Free pilot in Karnataka · Android app",
+    "titleLead": "Run your whole shop",
+    "titleAccent": "from one simple app.",
+    "subtitle": "GetLekka keeps your credit book, bills, stock and supplier dues in one place. It works without internet, and you share bills and reminders from your own WhatsApp.",
+    "ctaPrimary": "Join the free pilot",
+    "ctaSecondary": "See how it works",
+    "points": ["Works without internet", "Share from your own WhatsApp", "Free during the pilot"],
+    "phoneAlt": "Screens of the GetLekka app: the home screen and a customer page",
+    "chipOffline": "Works without internet",
+    "chipUndo": "Undo the latest entry"
+  },
+  "problem": {
+    "tag": "The everyday mess",
+    "heading": "Your shop's accounts are scattered everywhere.",
+    "cards": [
+      {
+        "title": "Udhaar in a notebook",
+        "desc": "Pages tear, names get mixed up, and customers argue about the amount."
+      },
+      {
+        "title": "Bills in a bill book",
+        "desc": "Copies get lost and every total is added by hand."
+      },
+      {
+        "title": "Stock in your head",
+        "desc": "You find out something is finished only when a customer asks for it."
+      },
+      {
+        "title": "Supplier dues on chits",
+        "desc": "Small slips of paper are easy to lose and hard to add up."
+      }
+    ],
+    "closing": "GetLekka brings all of it into one app on your phone."
+  },
+  "how": {
+    "tag": "How it works",
+    "heading": "Simple enough to learn in an afternoon.",
+    "steps": [
+      {
+        "title": "Add your customers and items",
+        "desc": "Type in the names of your customers, suppliers and the things you sell. You can start with just one."
+      },
+      {
+        "title": "Record as you work",
+        "desc": "Give credit, receive a payment, make a bill or note a purchase. Each one takes a few taps."
+      },
+      {
+        "title": "Check and share",
+        "desc": "See who owes you, what is running low and what you owe. Share a bill or a polite reminder from your own WhatsApp."
+      }
+    ]
+  },
+  "features": {
+    "tag": "What is inside",
+    "heading": "Everything a small shop keeps track of.",
+    "intro": "Five parts, one app, one place to look.",
+    "offline": {
+      "title": "Works without internet",
+      "desc": "Your records are saved on your phone, so the app keeps working in a shop with a weak signal."
+    },
+    "items": {
+      "credit": {
+        "title": "Credit book",
+        "headline": "Know who owes you, always.",
+        "desc": "Add credit when you give goods and a payment when money comes in. GetLekka works out the balance from the entries.",
+        "bullets": [
+          "A running balance for every customer",
+          "A full history of credit and payments",
+          "Made a mistake? Undo the latest entry. It stays in the history."
+        ]
+      },
+      "bills": {
+        "title": "Bills",
+        "headline": "Make a bill in seconds.",
+        "desc": "Pick a customer or a walk-in, add items, give a discount and choose paid or on credit.",
+        "bullets": [
+          "A bill on credit goes into the customer's balance",
+          "Share as text or PDF from your own WhatsApp",
+          "A list of all the bills you have made"
+        ]
+      },
+      "stock": {
+        "title": "Stock",
+        "headline": "See what is running low.",
+        "desc": "Add your items with units and prices. Selling on a bill reduces the stock, and every change is recorded.",
+        "bullets": [
+          "A low-stock alert on the home screen",
+          "Quantity changes are recorded, never overwritten",
+          "Bills reduce stock for you"
+        ]
+      },
+      "suppliers": {
+        "title": "Suppliers",
+        "headline": "Know what you owe.",
+        "desc": "Record what you buy and what you pay, and see the balance you owe each supplier.",
+        "bullets": [
+          "Purchases and payments in one history",
+          "A clear \"you owe\" balance per supplier",
+          "Undo the latest entry"
+        ]
+      },
+      "summary": {
+        "title": "Day summary",
+        "headline": "End the day with the numbers.",
+        "desc": "See the day's sales, credit given and money received in one place. You can switch on a reminder at 9 PM to check it.",
+        "bullets": [
+          "Sales, credit and money received together",
+          "An optional 9 PM reminder",
+          "Nothing to type"
+        ]
+      }
+    }
+  },
+  "voice": {
+    "tag": "Kannada voice entry · in testing",
+    "heading": "Say it in Kannada. Check it. Save it.",
+    "intro": "Tap the microphone and say what happened, for example \"Suresh, 650 rupees credit\". The app writes down what it heard and shows the customer, the amount and whether it is credit or a payment.",
+    "steps": [
+      {
+        "title": "Speak",
+        "desc": "Tap the microphone and say the entry in Kannada."
+      },
+      {
+        "title": "Check",
+        "desc": "A card shows the customer, amount and type. Voice can make mistakes, so look before you save."
+      },
+      {
+        "title": "Save",
+        "desc": "Nothing is saved until you say yes. If it is wrong, speak again or type it."
+      }
+    ],
+    "promise": "Nothing is saved until you check it.",
+    "note": "Voice entry is still being tested and is not a finished feature. It uses your phone's own speech recognition (usually Google's). GetLekka receives only the text it recognises, and does not record, keep or send your voice.",
+    "phoneAlt": "The voice entry screens: listening, and the check-before-saving card"
+  },
+  "trust": {
+    "tag": "Safe and simple",
+    "heading": "Your records, your control.",
+    "points": [
+      {
+        "title": "Records only",
+        "desc": "GetLekka never moves money and never asks for your UPI PIN, card number or bank password."
+      },
+      {
+        "title": "Saved on your phone",
+        "desc": "Your records are saved on your phone. Without signing in, nothing is sent anywhere."
+      },
+      {
+        "title": "You send the messages",
+        "desc": "Bills and reminders go from your own WhatsApp. GetLekka never messages your customers by itself."
+      },
+      {
+        "title": "Delete any time",
+        "desc": "Settings has \"Delete all my data\" to erase everything on your phone."
+      }
+    ]
+  },
+  "shops": {
+    "tag": "Made for small shops",
+    "heading": "Whatever you sell, the accounts are the same.",
+    "intro": "GetLekka is for shops that sell on credit, make bills and keep stock.",
+    "items": [
+      {
+        "name": "Kirana and grocery",
+        "desc": "Credit for regular customers, bills at the counter, and stock for the shelves."
+      },
+      {
+        "name": "Medical stores",
+        "desc": "Keep regular customers' dues in order and see which items are running low."
+      },
+      {
+        "name": "Tailors and boutiques",
+        "desc": "Note what each customer owes and keep your supplier dues in one place."
+      },
+      {
+        "name": "Salons and parlours",
+        "desc": "A simple record of customers who pay later, and a bill for each visit."
+      },
+      {
+        "name": "Mobile repair shops",
+        "desc": "Make a bill for each repair, track dues and keep an eye on spare-part stock."
+      }
+    ]
+  },
+  "pilotCta": {
+    "heading": "Be one of the first shops to try GetLekka.",
+    "sub": "We are preparing a free pilot in Karnataka. Tell us about your shop and we will get in touch.",
+    "button": "Join the free pilot",
+    "note": "Free during the pilot. Android only for now."
+  },
+  "pricingPage": {
+    "banner": "Free during the pilot.",
+    "body": "There is nothing to pay while we run the pilot. We will share pricing before any paid plan starts, and nothing will change without telling you first.",
+    "points": [
+      "No payment details are asked for in the pilot",
+      "Pricing is not decided yet and may change",
+      "You can stop using the app at any time"
+    ],
+    "cta": "Join the free pilot"
+  },
+  "downloadPage": {
+    "status": "Coming soon",
+    "heading": "The app is not on the Play Store yet.",
+    "body": "GetLekka is a prototype heading for a free pilot in Karnataka. Join the pilot and we will contact you with the app.",
+    "facts": [
+      "Android only for now. There is no iPhone app.",
+      "English screens for now. Kannada screens are planned.",
+      "Works without internet once installed."
+    ],
+    "cta": "Join the free pilot"
+  },
+  "aboutPage": {
+    "mission": "Help every small shop keep its accounts simple.",
+    "body": [
+      "Small shops keep their accounts in notebooks, bill books and memory. GetLekka is an Android app we are building in Karnataka to bring all of that into one simple place.",
+      "It is a prototype heading for a free pilot. We want to learn from real shopkeepers before we promise more."
+    ],
+    "principlesHeading": "What we hold to",
+    "principles": [
+      "We keep records. We never move your money.",
+      "We tell you plainly what the app can and cannot do yet.",
+      "You stay in control of your data."
+    ],
+    "contactLink": "Shopkeepers, partners and press: contact us"
+  },
+  "faq": {
+    "tag": "Help",
+    "heading": "Questions shopkeepers ask",
+    "moreTitle": "Still have a question?",
+    "items": [
+      {
+        "q": "What is GetLekka?",
+        "a": "GetLekka is an Android app for small shops. It keeps your credit book, bills, stock and supplier dues in one place."
+      },
+      {
+        "q": "Do I need internet?",
+        "a": "No. Your records are saved on your phone, so the app works without internet."
+      },
+      {
+        "q": "Is there an iPhone app?",
+        "a": "Not yet. GetLekka is Android only for now."
+      },
+      {
+        "q": "Where can I get the app?",
+        "a": "It is not on the Play Store yet. Join the free pilot and we will contact you."
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "It is free during the pilot. We will share pricing before any paid plan starts."
+      },
+      {
+        "q": "Will GetLekka message my customers?",
+        "a": "No. Bills and reminders are shared from your own WhatsApp, and you decide what to send. GetLekka never messages your customers by itself."
+      },
+      {
+        "q": "Does GetLekka move or hold my money?",
+        "a": "No. It only keeps records. It never asks for your UPI PIN, card number or bank password."
+      },
+      {
+        "q": "Can I undo a mistake?",
+        "a": "You can undo the latest entry. It stays in the history marked as undone, so your book stays honest."
+      },
+      {
+        "q": "Does voice entry work in Kannada?",
+        "a": "Kannada voice entry is being tested. You check a card showing the customer, amount and type before anything is saved, because voice can make mistakes."
+      },
+      {
+        "q": "Is my voice recorded?",
+        "a": "GetLekka does not record, keep or send your voice. Your phone's own speech recognition (usually Google's) turns it into text, and depending on your phone's settings Google may process the audio."
+      },
+      {
+        "q": "Which language is the app in?",
+        "a": "English for now. Kannada screens are planned."
+      },
+      {
+        "q": "Where is my data kept?",
+        "a": "On your phone. Without signing in, nothing is sent anywhere, except short error reports if the app crashes in a build that has a server address."
+      },
+      {
+        "q": "What if I lose or change my phone?",
+        "a": "In Settings you can save a backup file to Drive or send it to yourself on WhatsApp. Restoring from that file is not available yet. Online backup and restore is planned."
+      },
+      {
+        "q": "How do I delete my data?",
+        "a": "Open Settings and choose \"Delete all my data\". It erases everything on your phone."
+      },
+      {
+        "q": "Does it make GST bills?",
+        "a": "Not yet. Bills are simple: items, quantity, price and discount."
+      },
+      {
+        "q": "Which shops is it for?",
+        "a": "Small shops that sell on credit, make bills and keep stock, such as kirana, medical, tailor, salon and mobile repair shops."
+      }
+    ],
+    "homeLimit": 6,
+    "moreLink": "See all questions and answers"
+  },
+  "pages": {
+    "features": {
+      "eyebrow": "Features",
+      "title": "One app for the five things every shop keeps track of",
+      "description": "Credit book, bills, stock, supplier dues and a day summary. All on your phone, all working without internet."
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Start with one customer. Add the rest as you go.",
+      "description": "Add your customers and items, record as you work, then check and share."
+    },
+    "voice": {
+      "eyebrow": "Voice entry · in testing",
+      "title": "Speak your entry in Kannada",
+      "description": "Voice entry is being tested. You always check the details before anything is saved."
+    },
+    "shops": {
+      "eyebrow": "For shops",
+      "title": "Made for small shops",
+      "description": "Kirana, medical, tailor, salon and mobile repair shops all keep the same kinds of accounts."
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Free during the pilot",
+      "description": "No payment while we run the pilot. Pricing will be shared before any paid plan starts."
+    },
+    "download": {
+      "eyebrow": "Download",
+      "title": "Get the app",
+      "description": "GetLekka is an Android app. It is not on the Play Store yet."
+    },
+    "about": {
+      "eyebrow": "About",
+      "title": "About GetLekka",
+      "description": ""
+    },
+    "help": {
+      "eyebrow": "Help",
+      "title": "Questions and answers",
+      "description": "Plain answers about what GetLekka does, what it does not do yet, and your data."
+    }
   },
   "meta": {
     "home": {
-      "title": "GetLekka — Your shop's credit book on WhatsApp",
-      "description": "Send a voice note in Kannada, Hindi or English. GetLekka records udhaar, tracks payments and tells you who owes you money."
+      "title": "GetLekka: one app for your whole shop",
+      "description": "An Android app for small shops: credit book, bills, stock and supplier dues in one place. Works without internet. Free pilot in Karnataka."
+    },
+    "features": {
+      "title": "Features: credit book, bills, stock | GetLekka",
+      "description": "Credit book, bills, stock, supplier dues and a day summary in one Android app for small shops. Works without internet."
+    },
+    "howItWorks": {
+      "title": "How GetLekka works | GetLekka",
+      "description": "Add your customers and items, record as you work, then check and share bills and reminders from your own WhatsApp."
+    },
+    "voice": {
+      "title": "Kannada voice entry (in testing) | GetLekka",
+      "description": "Speak an entry in Kannada and check it before saving. Voice entry in GetLekka is still being tested and can make mistakes."
+    },
+    "forShops": {
+      "title": "For kirana, medical, tailor and salon shops | GetLekka",
+      "description": "GetLekka is made for small shops that sell on credit, make bills and keep stock: kirana, medical, tailor, salon and mobile repair."
     },
     "pricing": {
-      "title": "Pricing — GetLekka",
-      "description": "Free during the pilot. Planned plans after pilot: Basic ₹149/month and Pro ₹299/month. Pricing may change."
+      "title": "Pricing: free during the pilot | GetLekka",
+      "description": "GetLekka is free during the pilot in Karnataka. Pricing will be shared before any paid plan starts."
+    },
+    "download": {
+      "title": "Download GetLekka (coming soon) | GetLekka",
+      "description": "GetLekka is an Android app for small shops. It is not on the Play Store yet. Join the free pilot to get it."
     },
     "about": {
-      "title": "About — GetLekka",
-      "description": "Why we are building GetLekka: helping every small shop keep its accounts by simply speaking."
+      "title": "About GetLekka",
+      "description": "GetLekka is an Android app being built in Karnataka to keep a small shop's accounts in one simple place."
     },
     "pilot": {
-      "title": "Join the free pilot — GetLekka",
-      "description": "Apply for the free GetLekka pilot for shops in Karnataka. Keep your credit book on WhatsApp with voice notes."
+      "title": "Join the free pilot | GetLekka",
+      "description": "Apply to try the GetLekka Android app free during the pilot for small shops in Karnataka."
     },
     "contact": {
-      "title": "Contact — GetLekka",
-      "description": "Mentors, incubators, partners and press: get in touch with the GetLekka team at getlekka.hello@gmail.com."
+      "title": "Contact GetLekka",
+      "description": "Shopkeepers, partners and press: get in touch with the GetLekka team."
+    },
+    "help": {
+      "title": "Help and FAQ | GetLekka",
+      "description": "Answers about GetLekka: internet, voice, your data, backups, pricing and the pilot."
     },
     "privacy": {
-      "title": "Privacy Policy — GetLekka",
-      "description": "How GetLekka collects, uses and protects your information."
+      "title": "Privacy Policy | GetLekka",
+      "description": "How the GetLekka app and website handle your information, in plain words."
     },
     "terms": {
-      "title": "Terms of Service — GetLekka",
-      "description": "The terms that apply to the GetLekka website and free pilot."
+      "title": "Terms of Service | GetLekka",
+      "description": "The terms for using the GetLekka app and website during the pilot."
     }
   },
   "legal": {
-    "updated": "Last updated: 12 November 2026",
-    "draftNote": "This page is a draft and will be reviewed before launch.",
+    "updated": "Last updated: 30 December 2026",
+    "draftNote": "This page is a draft and has not yet been reviewed by a lawyer.",
+    "toc": "On this page",
     "privacy": {
       "title": "Privacy Policy",
       "sections": [
         {
-          "h": "1. Who we are",
+          "h": "1. What GetLekka is",
           "p": [
-            "GetLekka is a WhatsApp voice assistant for small shops in India. You can reach us at getlekka.hello@gmail.com."
+            "GetLekka is a prototype Android app, and this website, for small shops. The app keeps your records of credit, bills, stock and suppliers. It never moves money and never asks for a UPI PIN, bank password or card number."
           ]
         },
         {
-          "h": "2. What we collect",
+          "h": "2. Who we are and how to reach us",
           "p": [
-            "Website: the details you type into our forms (name, shop name, shop type, area, WhatsApp number, preferred language, email and message). We use cookieless analytics, so no tracking cookies are set.",
-            "Product (pilot): shop details, your UPI ID, customer names and numbers that you add, credit and payment entries, and your voice notes."
+            "GetLekka is being built in Karnataka, India. For questions, requests or complaints, write to getlekka.hello@gmail.com."
           ]
         },
         {
-          "h": "3. Why we collect it",
+          "h": "3. Your records stay on your phone",
           "p": [
-            "To run the service, to contact pilot shops, and to answer your messages."
+            "Everything you enter in the app is saved on your phone. Without signing in, nothing is sent anywhere, except error reports (see section 6)."
           ]
         },
         {
-          "h": "4. Where it is stored and for how long",
+          "h": "4. Online backup (planned)",
           "p": [
-            "Data is stored with our hosting and service providers. We keep it only as long as needed for the pilot and the service, or until you ask us to delete it."
+            "We plan to add optional online backup and restore, where you sign in with your mobile number. It is not available yet. When it is, a copy of your records would be sent to our server so you can restore them on a new phone, and this policy will be updated before it starts."
           ]
         },
         {
-          "h": "5. Who we share it with",
+          "h": "5. Voice entry",
           "p": [
-            "Only service providers who help us run GetLekka: WhatsApp/Meta, speech-to-text, AI model and hosting providers. We never sell your data."
+            "When you use the microphone, your phone's own speech recognition (usually Google's) turns your voice into text, and GetLekka receives only that text. GetLekka does not record, keep or send your voice. Depending on your phone's settings, Google may process the audio. Voice entry can make mistakes, so you always check the details before saving. If you are signed in and online, the sentence the phone wrote down (not your voice and not your customer list) may also be sent to our server, which asks Google's Gemini language model to work out the name, amount and type."
           ]
         },
         {
-          "h": "6. Your rights",
+          "h": "6. Error reports",
           "p": [
-            "You can ask to access, correct or delete your data at any time by emailing getlekka.hello@gmail.com. We follow India's Digital Personal Data Protection Act, 2023."
+            "If the app crashes it may send a short technical error report to our server, without your name or number. Long digit sequences are removed. This only happens in builds that have a server address."
           ]
         },
         {
-          "h": "7. Children",
+          "h": "7. Reminders and sharing",
           "p": [
-            "GetLekka is not meant for people under 18."
+            "Bills and reminders are shared through your phone's share sheet from your own WhatsApp. GetLekka never messages your customers by itself."
           ]
         },
         {
-          "h": "8. Security",
+          "h": "8. This website",
           "p": [
-            "We never ask for your UPI PIN, OTP or bank password. We use HTTPS and limit access to your data to what is needed to run the service."
+            "If you fill in the pilot or contact form, we receive what you type (your name, shop name, shop type, area, WhatsApp number, preferred language, email and message) through our form provider, Formspree. We use it only to answer you and to contact pilot shops. This website does not use tracking cookies and does not currently use analytics. If that changes we will say so here first."
           ]
         },
         {
-          "h": "9. Changes to this policy",
+          "h": "9. Deleting your data",
           "p": [
-            "If we change this policy we will update the date at the top of this page."
+            "In the app, Settings has \"Delete all my data\", which erases everything on your phone. To remove what you sent through the website forms, email us."
           ]
         },
         {
-          "h": "10. Contact and grievances",
+          "h": "10. Your rights",
           "p": [
-            "For questions, requests or complaints, write to getlekka.hello@gmail.com."
+            "You can ask to access, correct or delete the information we hold about you by emailing getlekka.hello@gmail.com. We aim to follow India's Digital Personal Data Protection Act, 2023."
           ]
+        },
+        {
+          "h": "11. Children",
+          "p": ["GetLekka is not meant for people under 18."]
+        },
+        {
+          "h": "12. Changes to this policy",
+          "p": ["If we change this policy we will update the date at the top of this page."]
         }
       ]
     },
@@ -378,47 +582,45 @@
         {
           "h": "1. The service",
           "p": [
-            "GetLekka lets shop owners keep a credit book by sending voice notes on WhatsApp. The website describes the service and lets you apply for the free pilot."
+            "GetLekka is a prototype Android app that lets a shop owner keep records of credit, bills, stock and supplier dues. This website describes the app and lets you apply for the free pilot."
           ]
         },
         {
-          "h": "2. Pilot is provided as is",
+          "h": "2. The pilot is provided as is",
           "p": [
-            "The pilot is free and still in testing. Features may change, and the service may be interrupted or may make mistakes."
+            "The pilot is free and still in testing. Features may change or stop working, and the app may contain mistakes."
           ]
         },
         {
-          "h": "3. You check your entries",
+          "h": "3. You check your records",
           "p": [
-            "GetLekka shows every entry back to you. You are responsible for checking that entries are correct and for using Undo or correcting them."
+            "You are responsible for checking that your entries are correct. Voice entry can make mistakes: always check the card before saving."
           ]
         },
         {
           "h": "4. We keep records only",
-          "p": [
-            "GetLekka keeps records. It does not hold, move or collect money on your behalf."
-          ]
+          "p": ["GetLekka keeps records. It does not hold, move or collect money on your behalf."]
         },
         {
           "h": "5. Acceptable use",
           "p": [
-            "Please use GetLekka only for lawful business record-keeping, and do not misuse or attempt to disrupt the service."
+            "Use GetLekka only for lawful business record-keeping, and do not misuse or try to disrupt it."
           ]
         },
         {
-          "h": "6. WhatsApp terms",
+          "h": "6. Other services",
           "p": [
-            "GetLekka works through WhatsApp, so WhatsApp's own terms and policies also apply to you."
+            "Bills and reminders are shared through WhatsApp, and voice entry uses your phone's speech recognition. Their own terms and policies also apply to you."
           ]
         },
         {
-          "h": "7. Limitation of liability",
+          "h": "7. Limits of liability",
           "p": [
-            "To the extent allowed by law, GetLekka is not liable for losses arising from errors in entries, interruptions, or use of the pilot."
+            "To the extent allowed by law, GetLekka is not liable for losses from mistakes in entries, interruptions, lost data or use of the pilot. Keep your own backup of important records."
           ]
         },
         {
-          "h": "8. Termination",
+          "h": "8. Ending",
           "p": [
             "You can stop using GetLekka at any time. We may end or change the pilot, or stop access for misuse."
           ]
@@ -431,39 +633,9 @@
         },
         {
           "h": "10. Contact",
-          "p": [
-            "Questions? Write to getlekka.hello@gmail.com."
-          ]
+          "p": ["Questions? Write to getlekka.hello@gmail.com."]
         }
       ]
-    },
-    "toc": "On this page"
-  },
-  "builtFor": {
-    "heading": "Whatever your shop sells, the worry about credit is the same.",
-    "sub": "GetLekka is for small shopkeepers who give credit, take payments and keep customer accounts every day.",
-    "items": [
-      "Kirana shops",
-      "Medical stores",
-      "Tailor shops",
-      "Salons",
-      "Mobile repair shops",
-      "Other small businesses"
-    ]
-  },
-  "footer": {
-    "navigation": "Links",
-    "legal": "Legal",
-    "builtFor": "Starting in Karnataka, for small shopkeepers across India."
-  },
-  "forms": {
-    "required": "This field is required.",
-    "requiredSr": "required",
-    "errorSummary": "Please fix the highlighted fields.",
-    "phoneInvalid": "Please enter a valid 10-digit mobile number.",
-    "consentRequired": "Please agree to the consent checkbox to proceed.",
-    "emailInvalid": "Please enter a valid email address.",
-    "selectOption": "Select an option",
-    "sendFailed": "Sorry, we couldn't send your details. Please try again, or email us at getlekka.hello@gmail.com."
+    }
   }
 }

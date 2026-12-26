@@ -52,7 +52,9 @@ export function FieldError({ id, message }: { id: string; message?: string }) {
 
 /** Builds the aria attributes a control needs from its field state. */
 export function describedBy(id: string, opts: { error?: string; help?: string }) {
-  const ids = [opts.error ? `${id}-error` : null, opts.help && !opts.error ? `${id}-help` : null].filter(Boolean);
+  const ids = [opts.error ? `${id}-error` : null, opts.help && !opts.error ? `${id}-help` : null].filter(
+    Boolean,
+  );
   return {
     'aria-invalid': opts.error ? true : undefined,
     'aria-describedby': ids.length ? ids.join(' ') : undefined,
